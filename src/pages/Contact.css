@@ -1,0 +1,128 @@
+.contact-page {
+  padding: 0 var(--space-md) var(--space-2xl) var(--space-md);
+  padding-top: calc(env(safe-area-inset-top) + 80px); /* Account for header */
+  min-height: 100vh;
+}
+
+.contact-page__header {
+  margin-bottom: var(--space-xl);
+}
+
+.contact-page__title {
+  font-size: var(--font-2xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 var(--space-xs) 0;
+  letter-spacing: -0.02em;
+}
+
+.contact-page__subtitle {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.contact-section {
+  margin-bottom: var(--space-xl);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md) var(--space-sm);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+}
+
+.contact-section__title {
+  font-size: var(--font-base);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 var(--space-md) var(--space-sm);
+}
+
+/* Row items similar to profile */
+.contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.02);
+  margin-bottom: var(--space-sm);
+  transition: all var(--transition-base);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.contact-row:last-child {
+  margin-bottom: 0;
+}
+
+.contact-row:hover {
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateY(-2px);
+}
+
+.contact-row__left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.contact-row__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.contact-row__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.contact-row__title {
+  font-size: var(--font-sm);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.contact-row__value {
+  font-size: var(--font-xs);
+  color: var(--text-muted);
+}
+
+.contact-row__chevron {
+  color: var(--text-muted);
+  font-size: 1.25rem;
+}
+
+.contact-support-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-xl) var(--space-md);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(108, 92, 231, 0.1), rgba(0, 206, 201, 0.1));
+  border: 1px solid rgba(108, 92, 231, 0.2);
+}
+
+.contact-support-card__title {
+  font-size: var(--font-base);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.contact-support-card__desc {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.contact-support-card__bold {
+  color: var(--accent-cyan);
+  font-weight: 500;
+}

@@ -1,0 +1,99 @@
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-lg) var(--space-md);
+  padding-top: max(var(--space-lg), env(safe-area-inset-top));
+  animation: fadeInUp 0.5s ease both;
+}
+
+.dashboard-header__left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.dashboard-header__greeting {
+  font-size: var(--font-2xl);
+  font-weight: 700;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+}
+
+.dashboard-header__date {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.dashboard-header__right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.dashboard-header__notification {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  transition: all var(--transition-base);
+}
+
+.dashboard-header__notification:hover {
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+}
+
+.dashboard-header__badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--accent-pink);
+  box-shadow: 0 0 8px rgba(253, 121, 168, 0.5);
+}
+
+.dashboard-header__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-base);
+  font-weight: 700;
+  color: white;
+  box-shadow: 0 0 16px rgba(108, 92, 231, 0.3);
+  transition: transform var(--transition-base);
+}
+
+.dashboard-header__avatar:hover {
+  transform: scale(1.05);
+}
+
+@media (min-width: 768px) {
+  .dashboard-header {
+    padding: var(--space-xl) var(--space-lg);
+    max-width: 800px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .dashboard-header__greeting {
+    font-size: var(--font-3xl);
+  }
+}

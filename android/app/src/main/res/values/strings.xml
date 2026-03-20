@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">flutterhealthapp</string>
+    <string name="title_activity_main">flutterhealthapp</string>
+    <string name="package_name">com.flutterhealthapp.app</string>
+    <string name="custom_url_scheme">com.flutterhealthapp.app</string>
+</resources>

@@ -1,0 +1,93 @@
+.navbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--bg-nav);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: var(--shadow-nav);
+  z-index: 100;
+  padding: var(--space-sm) 0;
+  padding-bottom: max(var(--space-sm), env(safe-area-inset-bottom));
+  animation: slideUp 0.5s ease both;
+}
+
+.navbar__list {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.navbar__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+  position: relative;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.navbar__item::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%) scaleX(0);
+  width: 24px;
+  height: 3px;
+  background: var(--gradient-primary);
+  border-radius: 2px;
+  transition: transform var(--transition-base);
+}
+
+.navbar__item--active::before {
+  transform: translateX(-50%) scaleX(1);
+}
+
+.navbar__icon {
+  font-size: 1.25rem;
+  color: var(--text-muted);
+  transition: all var(--transition-base);
+}
+
+.navbar__item--active .navbar__icon {
+  color: var(--accent-cyan);
+  filter: drop-shadow(0 0 8px rgba(0, 206, 201, 0.4));
+}
+
+.navbar__label {
+  font-size: var(--font-xs);
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: color var(--transition-base);
+}
+
+.navbar__item--active .navbar__label {
+  color: var(--accent-cyan);
+}
+
+.navbar__item:hover .navbar__icon {
+  color: var(--text-secondary);
+  transform: translateY(-1px);
+}
+
+.navbar__item--active:hover .navbar__icon {
+  color: var(--accent-cyan);
+}
+
+/* Desktop: wider layout */
+@media (min-width: 768px) {
+  .navbar {
+    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+    max-width: 480px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}

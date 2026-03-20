@@ -1,0 +1,174 @@
+{
+  "user": {
+    "name": "Sumit Chauhan",
+    "initials": "SC",
+    "role": "Fitness Enthusiast • Premium Plan",
+    "stats": {
+      "dayStreak": "42",
+      "workouts": "186",
+      "calBurned": "128K"
+    }
+  },
+  "dashboard": {
+    "widgets": [
+      { "id": "steps", "label": "Steps", "value": "8,432", "trend": "+12%", "trendDir": "up", "icon": "IoFootsteps", "variant": "revenue" },
+      { "id": "calories", "label": "Calories", "value": "1,847", "trend": "+8%", "trendDir": "up", "icon": "IoFlame", "variant": "users" },
+      { "id": "distance", "label": "Distance", "value": "5.2 km", "trend": "-3%", "trendDir": "down", "icon": "IoNavigate", "variant": "orders" },
+      { "id": "active", "label": "Active Min", "value": "64", "trend": "+15%", "trendDir": "up", "icon": "IoTimer", "variant": "conversion" }
+    ],
+    "todayWorkouts": [
+      { "text": "Morning Run — 5.2 km", "time": "6:30 AM • 32 min", "color": "var(--gradient-primary)", "icon": "IoFitness" },
+      { "text": "HIIT Training", "time": "8:00 AM • 25 min", "color": "var(--gradient-success)", "icon": "HiLightningBolt" },
+      { "text": "Cycling Session", "time": "5:30 PM • 45 min", "color": "var(--gradient-accent)", "icon": "IoBicycle" },
+      { "text": "Evening Yoga", "time": "7:00 PM • 30 min", "color": "var(--gradient-warning)", "icon": "IoBody" }
+    ],
+    "weeklyChart": {
+      "points": [
+        { "day": "Mon", "value": 6200 },
+        { "day": "Tue", "value": 8400 },
+        { "day": "Wed", "value": 7100 },
+        { "day": "Thu", "value": 9800 },
+        { "day": "Fri", "value": 8500 },
+        { "day": "Sat", "value": 11200 },
+        { "day": "Sun", "value": 8432 }
+      ],
+      "stats": [
+        { "value": "59,632", "label": "Total Steps", "isTrend": false },
+        { "value": "8,519", "label": "Avg/Day", "isTrend": false },
+        { "value": "+22%", "label": "vs last week", "isTrend": true, "trendDir": "up" }
+      ]
+    },
+    "quickStart": [
+      { "label": "Run", "icon": "IoFitness", "bg": "rgba(108,92,231,0.15)", "color": "var(--accent-purple)" },
+      { "label": "Strength", "icon": "IoBarbell", "bg": "rgba(0,184,148,0.15)", "color": "var(--accent-green)" },
+      { "label": "Cycle", "icon": "IoBicycle", "bg": "rgba(253,121,168,0.15)", "color": "var(--accent-pink)" },
+      { "label": "Yoga", "icon": "IoBody", "bg": "rgba(225,112,85,0.15)", "color": "var(--accent-orange)" }
+    ],
+    "healthTips": [
+      { "title": "Hydration Reminder", "desc": "Drink at least 8 glasses of water today", "type": "info" },
+      { "title": "Step Goal Alert", "desc": "Only 1,568 steps left to reach your daily goal!", "type": "warning" },
+      { "title": "Streak Milestone", "desc": "🔥 7-day workout streak — keep it up!", "type": "success" }
+    ]
+  },
+  "analytics": {
+    "periods": ["Today", "7 Days", "30 Days", "90 Days"],
+    "metrics": [
+      { "label": "Total Steps", "value": "59,632", "change": "+22%", "dir": "up" },
+      { "label": "Calories Burned", "value": "12,840", "change": "+14%", "dir": "up" },
+      { "label": "Workouts", "value": "12", "change": "+3", "dir": "up" },
+      { "label": "Avg Heart Rate", "value": "72 bpm", "change": "-2%", "dir": "up" }
+    ],
+    "chartData": [
+      { "label": "Mon", "height": 48, "color": "var(--accent-green)" },
+      { "label": "Tue", "height": 65, "color": "var(--accent-cyan)" },
+      { "label": "Wed", "height": 55, "color": "var(--accent-green)" },
+      { "label": "Thu", "height": 75, "color": "var(--accent-cyan)" },
+      { "label": "Fri", "height": 66, "color": "var(--accent-green)" },
+      { "label": "Sat", "height": 86, "color": "var(--accent-cyan)" },
+      { "label": "Sun", "height": 65, "color": "var(--accent-green)" }
+    ],
+    "topWorkouts": [
+      { "name": "Morning Run", "views": "2,480 cal" },
+      { "name": "HIIT Training", "views": "1,920 cal" },
+      { "name": "Cycling", "views": "1,640 cal" },
+      { "name": "Yoga Flow", "views": "680 cal" },
+      { "name": "Swimming", "views": "540 cal" }
+    ],
+    "bodyMetrics": [
+      { "name": "Steps", "pct": 84, "color": "var(--accent-green)", "bg": "rgba(0,184,148,0.15)", "icon": "IoFootsteps" },
+      { "name": "Calories", "pct": 72, "color": "var(--accent-orange)", "bg": "rgba(225,112,85,0.15)", "icon": "IoFlame" },
+      { "name": "Active Minutes", "pct": 91, "color": "var(--accent-cyan)", "bg": "rgba(0,206,201,0.15)", "icon": "IoTimer" },
+      { "name": "Hydration", "pct": 56, "color": "var(--accent-purple)", "bg": "rgba(108,92,231,0.15)", "icon": "IoBody" }
+    ]
+  },
+  "activity": {
+    "filters": ["All", "Running", "Strength", "Cycling", "Yoga"],
+    "timeline": [
+      {
+        "date": "Today",
+        "entries": [
+          {
+            "icon": "IoFitness", "iconBg": "rgba(0,184,148,0.15)", "iconColor": "var(--accent-green)",
+            "title": "Morning Run", "desc": "5.2 km • 32 min • 320 cal burned", "time": "6:30 AM",
+            "badge": "success", "badgeText": "Completed"
+          },
+          {
+            "icon": "IoBarbell", "iconBg": "rgba(108,92,231,0.15)", "iconColor": "var(--accent-purple)",
+            "title": "Upper Body Strength", "desc": "12 exercises • 45 min • 280 cal burned", "time": "8:15 AM",
+            "badge": "success", "badgeText": "Completed"
+          },
+          {
+            "icon": "IoBody", "iconBg": "rgba(0,206,201,0.15)", "iconColor": "var(--accent-cyan)",
+            "title": "Evening Yoga", "desc": "Flexibility flow • 30 min", "time": "7:00 PM",
+            "badge": "info", "badgeText": "Upcoming"
+          }
+        ]
+      },
+      {
+        "date": "Yesterday",
+        "entries": [
+          {
+            "icon": "IoBicycle", "iconBg": "rgba(253,121,168,0.15)", "iconColor": "var(--accent-pink)",
+            "title": "Cycling Session", "desc": "18.4 km • 52 min • 440 cal burned", "time": "6:00 AM",
+            "badge": "success", "badgeText": "Completed"
+          },
+          {
+            "icon": "IoBarbell", "iconBg": "rgba(108,92,231,0.15)", "iconColor": "var(--accent-purple)",
+            "title": "Leg Day Workout", "desc": "10 exercises • 50 min • 350 cal burned", "time": "5:30 PM",
+            "badge": "success", "badgeText": "Completed"
+          },
+          {
+            "icon": "IoFootsteps", "iconBg": "rgba(0,184,148,0.15)", "iconColor": "var(--accent-green)",
+            "title": "Evening Walk", "desc": "3.1 km • 38 min • 150 cal burned", "time": "7:45 PM",
+            "badge": "success", "badgeText": "Completed"
+          }
+        ]
+      },
+      {
+        "date": "March 18",
+        "entries": [
+          {
+            "icon": "IoFitness", "iconBg": "rgba(0,184,148,0.15)", "iconColor": "var(--accent-green)",
+            "title": "Interval Sprint Training", "desc": "4.8 km • 28 min • 390 cal burned", "time": "6:15 AM",
+            "badge": "success", "badgeText": "Completed"
+          },
+          {
+            "icon": "IoBody", "iconBg": "rgba(225,112,85,0.15)", "iconColor": "var(--accent-orange)",
+            "title": "Rest Day — Stretching", "desc": "Recovery session • 20 min", "time": "8:00 PM",
+            "badge": "warning", "badgeText": "Recovery"
+          }
+        ]
+      }
+    ]
+  },
+  "profile": {
+    "personalInfo": [
+      { "icon": "IoBody", "label": "Height", "value": "5'10\" (178 cm)", "bg": "rgba(108,92,231,0.15)", "color": "var(--accent-purple)" },
+      { "icon": "IoScale", "label": "Weight", "value": "75 kg (165 lbs)", "bg": "rgba(0,206,201,0.15)", "color": "var(--accent-cyan)" },
+      { "icon": "IoFitness", "label": "Goal", "value": "10,000 steps / day", "bg": "rgba(0,184,148,0.15)", "color": "var(--accent-green)" },
+      { "icon": "IoCalendar", "label": "Member Since", "value": "January 2024", "bg": "rgba(225,112,85,0.15)", "color": "var(--accent-orange)" }
+    ],
+    "preferences": [
+      { "icon": "IoNotifications", "label": "Workout Reminders", "on": true, "bg": "rgba(0,184,148,0.15)", "color": "var(--accent-green)" },
+      { "icon": "IoHeart", "label": "Heart Rate Alerts", "on": true, "bg": "rgba(253,121,168,0.15)", "color": "var(--accent-pink)" },
+      { "icon": "IoShareSocial", "label": "Share Progress", "on": false, "bg": "rgba(0,206,201,0.15)", "color": "var(--accent-cyan)" },
+      { "icon": "IoMoon", "label": "Dark Mode", "on": true, "bg": "rgba(108,92,231,0.15)", "color": "var(--accent-purple)" }
+    ]
+  },
+  "contact": {
+    "methods": [
+      { "icon": "IoMail", "title": "Email", "value": "support@fitapp.com", "action": "Send Email", "bg": "rgba(0,206,201,0.15)", "color": "var(--accent-cyan)" },
+      { "icon": "IoCall", "title": "Phone", "value": "+1 (800) 123-4567", "action": "Call Now", "bg": "rgba(0,184,148,0.15)", "color": "var(--accent-green)" },
+      { "icon": "IoLocation", "title": "Address", "value": "123 Fitness Ave, NY 10001", "action": "Get Directions", "bg": "rgba(108,92,231,0.15)", "color": "var(--accent-purple)" }
+    ],
+    "social": [
+      { "platform": "Instagram", "handle": "@fitapp_official", "icon": "IoLogoInstagram", "color": "var(--accent-pink)", "bg": "rgba(253,121,168,0.15)" },
+      { "platform": "Twitter", "handle": "@FitAppSupport", "icon": "IoLogoTwitter", "color": "var(--accent-cyan)", "bg": "rgba(0,206,201,0.15)" },
+      { "platform": "YouTube", "handle": "FitApp Trainings", "icon": "IoLogoYoutube", "color": "var(--accent-orange)", "bg": "rgba(225,112,85,0.15)" }
+    ],
+    "support": {
+      "hours": "Mon-Fri: 9am - 8pm EST",
+      "avgResponse": "Under 2 hours"
+    }
+  }
+}
